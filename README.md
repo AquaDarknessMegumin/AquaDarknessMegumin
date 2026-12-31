@@ -1,5 +1,6 @@
+[README.md](https://github.com/user-attachments/files/37054018/README.md)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/48bf455c-f6f8-4090-9d9a-e33c50976f6f" width="840" alt="Shawn Ryan Nacario. Class: Software Engineer. Next class: AI engineer. Quest: solving practical problems.">
+  <img src="./banner.svg" width="840" alt="Shawn Ryan Nacario. Class: software engineer. Next class: AI engineer. Quest: solving practical problems.">
 </p>
 
 <p align="center">
